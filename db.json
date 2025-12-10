@@ -1,0 +1,14 @@
+{
+  "workflow": [],
+  "logs": [],
+  "simulate": [
+    {
+      "id": 1,
+      "results": [
+        { "step": 1, "node": "start", "status": "executed" },
+        { "step": 2, "node": "task-123", "status": "executed" },
+        { "step": 3, "node": "end", "status": "executed" }
+      ]
+    }
+  ]
+}
